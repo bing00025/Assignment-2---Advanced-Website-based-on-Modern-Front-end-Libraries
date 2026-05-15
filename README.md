@@ -6,9 +6,7 @@ The problem this solves: casual budgeters often give up on expense tracking beca
 
 ## Demo
 
-<video src="./asset/Screen Recording 2026-05-15 at 18.48.05.mov" controls style="width: 100%; height: 500px;">
-  Your browser does not support the video tag.
-</video>
+Please see: ![Demo Video](https://github.com/bing00025/Assignment-2---Advanced-Website-based-on-Modern-Front-end-Libraries/blob/main/asset/Screen%20Recording%202026-05-15%20at%2018.48.05.mov)
 
 ## Technical stack
 
