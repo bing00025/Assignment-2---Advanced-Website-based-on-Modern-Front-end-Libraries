@@ -1,0 +1,57 @@
+[
+  {
+    "_id": "cc0000000000000000000001",
+    "user_id": "aa0000000000000000000001",
+    "username": "admin",
+    "action": "login",
+    "entity": "user",
+    "entity_id": "aa0000000000000000000001",
+    "details": null,
+    "timestamp": "2026-04-01T08:00:00+00:00",
+    "ip": "127.0.0.1"
+  },
+  {
+    "_id": "cc0000000000000000000002",
+    "user_id": "aa0000000000000000000002",
+    "username": "demo",
+    "action": "register",
+    "entity": "user",
+    "entity_id": "aa0000000000000000000002",
+    "details": null,
+    "timestamp": "2026-04-02T00:00:00+00:00",
+    "ip": "127.0.0.1"
+  },
+  {
+    "_id": "cc0000000000000000000003",
+    "user_id": "aa0000000000000000000002",
+    "username": "demo",
+    "action": "login",
+    "entity": "user",
+    "entity_id": "aa0000000000000000000002",
+    "details": null,
+    "timestamp": "2026-04-02T08:00:00+00:00",
+    "ip": "127.0.0.1"
+  },
+  {
+    "_id": "cc0000000000000000000004",
+    "user_id": "aa0000000000000000000002",
+    "username": "demo",
+    "action": "create_expense",
+    "entity": "expense",
+    "entity_id": "bb0000000000000000000001",
+    "details": "Weekly groceries",
+    "timestamp": "2026-04-02T08:10:00+00:00",
+    "ip": "127.0.0.1"
+  },
+  {
+    "_id": "cc0000000000000000000005",
+    "user_id": "aa0000000000000000000003",
+    "username": "student",
+    "action": "register",
+    "entity": "user",
+    "entity_id": "aa0000000000000000000003",
+    "details": null,
+    "timestamp": "2026-04-03T00:00:00+00:00",
+    "ip": "127.0.0.1"
+  }
+]

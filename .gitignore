@@ -1,0 +1,26 @@
+# python
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/venv/
+
+# node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# env files
+**/.env
+**/.env.local
+
+# os
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+logs/
+
+# editor
+.vscode/
+.idea/

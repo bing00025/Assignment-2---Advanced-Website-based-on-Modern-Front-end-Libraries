@@ -1,0 +1,167 @@
+[
+  {
+    "_id": "bb0000000000000000000001",
+    "user_id": "aa0000000000000000000002",
+    "title": "Weekly groceries",
+    "category": "Groceries",
+    "amount": 85.40,
+    "date": "2026-04-01",
+    "description": "Coles - fruit, vegetables and bread",
+    "created_at": "2026-04-01T09:00:00+00:00",
+    "updated_at": "2026-04-01T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000002",
+    "user_id": "aa0000000000000000000002",
+    "title": "Opal top up",
+    "category": "Transport",
+    "amount": 40.00,
+    "date": "2026-04-02",
+    "description": "Fortnightly commute",
+    "created_at": "2026-04-02T09:00:00+00:00",
+    "updated_at": "2026-04-02T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000003",
+    "user_id": "aa0000000000000000000002",
+    "title": "Coffee and muffin",
+    "category": "Food and drink",
+    "amount": 9.50,
+    "date": "2026-04-03",
+    "description": "Central Park cafe",
+    "created_at": "2026-04-03T09:00:00+00:00",
+    "updated_at": "2026-04-03T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000004",
+    "user_id": "aa0000000000000000000002",
+    "title": "Electricity bill",
+    "category": "Utilities",
+    "amount": 128.75,
+    "date": "2026-04-05",
+    "description": "Quarterly bill",
+    "created_at": "2026-04-05T09:00:00+00:00",
+    "updated_at": "2026-04-05T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000005",
+    "user_id": "aa0000000000000000000002",
+    "title": "Cinema ticket",
+    "category": "Entertainment",
+    "amount": 22.00,
+    "date": "2026-04-06",
+    "description": "Dendy Newtown",
+    "created_at": "2026-04-06T09:00:00+00:00",
+    "updated_at": "2026-04-06T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000006",
+    "user_id": "aa0000000000000000000002",
+    "title": "Gym membership",
+    "category": "Health and fitness",
+    "amount": 59.00,
+    "date": "2026-04-07",
+    "description": "Monthly direct debit",
+    "created_at": "2026-04-07T09:00:00+00:00",
+    "updated_at": "2026-04-07T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000007",
+    "user_id": "aa0000000000000000000002",
+    "title": "Textbook",
+    "category": "Education",
+    "amount": 74.95,
+    "date": "2026-04-09",
+    "description": "Internet Programming reference",
+    "created_at": "2026-04-09T09:00:00+00:00",
+    "updated_at": "2026-04-09T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000008",
+    "user_id": "aa0000000000000000000002",
+    "title": "Dinner with friends",
+    "category": "Food and drink",
+    "amount": 48.30,
+    "date": "2026-04-11",
+    "description": "Thai restaurant Haymarket",
+    "created_at": "2026-04-11T09:00:00+00:00",
+    "updated_at": "2026-04-11T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000009",
+    "user_id": "aa0000000000000000000002",
+    "title": "Internet bill",
+    "category": "Utilities",
+    "amount": 79.00,
+    "date": "2026-04-13",
+    "description": "NBN monthly plan",
+    "created_at": "2026-04-13T09:00:00+00:00",
+    "updated_at": "2026-04-13T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000010",
+    "user_id": "aa0000000000000000000002",
+    "title": "New headphones",
+    "category": "Electronics",
+    "amount": 129.00,
+    "date": "2026-04-15",
+    "description": "Over-ear, wireless",
+    "created_at": "2026-04-15T09:00:00+00:00",
+    "updated_at": "2026-04-15T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000011",
+    "user_id": "aa0000000000000000000003",
+    "title": "Pharmacy",
+    "category": "Health and fitness",
+    "amount": 18.50,
+    "date": "2026-04-02",
+    "description": "Cold and flu tablets",
+    "created_at": "2026-04-02T09:00:00+00:00",
+    "updated_at": "2026-04-02T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000012",
+    "user_id": "aa0000000000000000000003",
+    "title": "Lunch on campus",
+    "category": "Food and drink",
+    "amount": 12.50,
+    "date": "2026-04-04",
+    "description": "UTS Tower food court",
+    "created_at": "2026-04-04T09:00:00+00:00",
+    "updated_at": "2026-04-04T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000013",
+    "user_id": "aa0000000000000000000003",
+    "title": "Stationery",
+    "category": "Education",
+    "amount": 24.80,
+    "date": "2026-04-08",
+    "description": "Notebooks and pens",
+    "created_at": "2026-04-08T09:00:00+00:00",
+    "updated_at": "2026-04-08T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000014",
+    "user_id": "aa0000000000000000000003",
+    "title": "Bus fare",
+    "category": "Transport",
+    "amount": 6.40,
+    "date": "2026-04-10",
+    "description": "Return trip to library",
+    "created_at": "2026-04-10T09:00:00+00:00",
+    "updated_at": "2026-04-10T09:00:00+00:00"
+  },
+  {
+    "_id": "bb0000000000000000000015",
+    "user_id": "aa0000000000000000000003",
+    "title": "Birthday gift",
+    "category": "Gifts",
+    "amount": 45.00,
+    "date": "2026-04-12",
+    "description": "Book voucher",
+    "created_at": "2026-04-12T09:00:00+00:00",
+    "updated_at": "2026-04-12T09:00:00+00:00"
+  }
+]

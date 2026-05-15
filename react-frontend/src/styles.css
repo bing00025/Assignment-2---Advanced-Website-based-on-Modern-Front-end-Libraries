@@ -1,0 +1,69 @@
+body {
+  background-color: #f5f7fa;
+  min-height: 100vh;
+}
+
+.expense-row:hover {
+  background-color: #f0f4ff;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.desc-cell {
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.progress.bar-thin {
+  height: 6px;
+  border-radius: 3px;
+}
+
+.stat-icon {
+  font-size: 2rem;
+  opacity: 0.85;
+}
+
+.empty-state {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #6c757d;
+}
+
+.page-fade {
+  animation: pageFadeIn 0.18s ease;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.navbar-brand .bi {
+  margin-right: 0.5rem;
+}
+
+.toast-stack {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1080;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.live-search .bi {
+  color: #6c757d;
+}
